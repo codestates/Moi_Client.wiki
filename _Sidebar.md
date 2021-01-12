@@ -1,2 +1,2 @@
 __Home__
-+ Moi
++ [Moi](https://github.com/codestates/Moi_Client/wiki)
