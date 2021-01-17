@@ -7,4 +7,4 @@ __Team__
 
 __Project__
 + [DB Schema](https://github.com/codestates/Moi_Client/wiki/DB-Schema)
-+ [Client-FlowChart](https://github.com/codestates/Moi_Client/wiki/client-FlowChart)
++ [Client-Flow Chart](https://github.com/codestates/Moi_Client/wiki/Client---Flow-Chart)
