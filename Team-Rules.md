@@ -28,6 +28,13 @@
 +  릴리즈가 결정되면 `dev` branch를 `master` branch에 merge하는 PR을 작성하고 리뷰 후 merge를 합니다
    (`master` ← `dev`)
 
-:hash: Code Style
+:hash: __Code Style__
 --
-__변수 이름 - CamelCase__
+* __변수 이름 - CamelCase__
+
+* __파일, 생성자 이름 - PascalCase__
+
+* __디자인 패턴 - MVC__ 
+
+:hash: __Node & NPM Version__
+
