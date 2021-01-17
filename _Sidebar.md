@@ -6,5 +6,6 @@ __Team__
 + [Team Rules](https://github.com/codestates/Moi_Client/wiki/Team-Rules)
 
 __Project__
++ [Requirements](https://github.com/codestates/Moi_Client/wiki/Requirements)
 + [DB Schema](https://github.com/codestates/Moi_Client/wiki/DB-Schema)
 + [Flow Chart](https://github.com/codestates/Moi_Client/wiki/Flow-Chart)
