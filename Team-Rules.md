@@ -23,7 +23,8 @@
    + 파일 삭제 및 기능 삭제 : Delete
 + __(Optional) Conflict during PR__
   
-   +  merge하려는 대상 branch와 충돌이 나면 대상 branch를 rebase해서 적절히 충돌을 해결하고 force push `git push origin -f`합니다.
+   +  merge하려는 대상 branch와 충돌이 나면 대상 branch를 rebase해서 적절히 충돌을 해결하고 force push 
+      `git push origin -f`합니다.
 +  절대 임의로 `Squash and merge`를 하지 않습니다.
 +  릴리즈가 결정되면 `dev` branch를 `master` branch에 merge하는 PR을 작성하고 리뷰 후 merge를 합니다
    (`master` ← `dev`)
