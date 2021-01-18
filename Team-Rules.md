@@ -35,7 +35,20 @@
 
 * __파일, 생성자 이름 - PascalCase__
 
-* __디자인 패턴 - MVC__ 
+* __디자인 패턴 - MVC__
+
+| ESLint 🔧 & Prettier 🎨 | common settings|
+| :-| :-----------|
+| **code_rules** | AirBnb-style-guide (EsLint) |
+| **parser** | babel-eslint (EsLint) |
+| **semi**    | true (Prettier) |
+| **singleQuote**    |  true (Prettier) |
+| **react/prop-types (EsLint & client)** | 1  |
+--- 
+| Client (React) 🎨 | |
+| :-| :-----------|
+| **React Design pattern** | Presentational and Container Components  |
+| **Redux Design pattern** | Ducks pattern |
 
 :hash: __Node & NPM Version__
 
