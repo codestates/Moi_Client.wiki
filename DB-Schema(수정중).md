@@ -1,3 +1,4 @@
 # 📃 Moi DB Schema Modeling
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F0da183ff-b681-477a-89b4-9788ba1a8abe%2FNew_Model_diagram_-_Model.png?table=block&id=41bcc323-a9ff-448a-a7da-7da144c34c59&width=3840&userId=00bcb7e1-ceee-442b-927c-0f939fb6f8c0&cache=v2)
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F573f734c-74e5-4142-bb86-76ddfa9a0eb6%2FNew_Model_diagram_-_resumes.png?table=block&id=bacc5b11-75a9-4538-9ac7-6dfd47a8eefe&width=3840&userId=00bcb7e1-ceee-442b-927c-0f939fb6f8c0&cache=v2)
+
+![moi-db-schema](https://www.notion.so/model-a7e0286fc1794e12be37b919f1fdb88e#41bcc323a9ff448aa7da7da144c34c59)
+![moi-physical-data-model](https://www.notion.so/model-a7e0286fc1794e12be37b919f1fdb88e#bacc5b1175a945389ac76dfd47a8eefe)
