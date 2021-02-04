@@ -10,9 +10,36 @@
 </details>
 <details>
 <summary>박준형[Team Member]</summary>
+
 - **Position** : Front
 - **Stack** :  `React`, `Typescript`, `React-Hooks`, `Redux`, `Redux-saga`, `module-css`
-   
+
+    - **Basic_design  ⚙️**
+        - 리액트 디자인 패턴 선정 및 코드 스타일 가이드 규정
+        - '**Figma**'를 이용한 화면 설계
+        - 기본 이력서 양식 및 로고 디자인
+    - **Write page 📝**
+        - 이미지 크롭 및 업로드 모달 작업
+        - 작성된 내용을 기반으로 PDF 파일 변환 및 다운로드 기능 구현
+        - Redux와 custom Hook을 이용한 상태 관리 로직 작성
+        - Local storage와 Redux를 이용한 임시저장 기능 구현
+        - Redux-saga와   custom Hook을 이용한 비동기 통신 로직 및 CRUD 구현
+        - 일반 및 반응형 디자인 작업
+    - **Header  💁🏻**
+
+        페이지 헤더 작업  
+
+        일반 및 반응형 스타일 작업
+
+        헤더 내 드롭다운 메뉴 및 라우팅 추가
+
+    - **Landing page  🏠**
+        - '사용자 후기' 섹션 및 '작성 Tip' 섹션 작업
+        - scroll event 추가
+        - 일반 및 반응형 디자인 작업
+    - **Template page 📋**
+        - 템플릿 카드 작업
+        - 일반 및 반응형 디자인 작업
 
 </details>
 <details>
