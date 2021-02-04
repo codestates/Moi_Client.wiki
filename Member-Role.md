@@ -10,6 +10,10 @@
 </details>
 <details>
 <summary>박준형[Team Member]</summary>
+- **Position** : Front
+- **Stack** :  `React`, `Typescript`, `React-Hooks`, `Redux`, `Redux-saga`, `module-css`
+   
+
 </details>
 <details>
 <summary>전낙원[Team Member]</summary>
