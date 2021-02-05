@@ -9,5 +9,5 @@ __Project__
 + [Requirements](https://github.com/codestates/Moi_Client/wiki/Requirements)
 + [DB Schema](https://github.com/codestates/Moi_Client/wiki/DB-Schema)
 + [Flow Chart](https://github.com/codestates/Moi_Client/wiki/Flow-Chart)
-+ [UI Design](https://github.com/codestates/Moi_Client/wiki/UI-Design(진행중))
++ [UI Design](https://github.com/codestates/Moi_Client/wiki/UI-Design)
 + [API Document](https://github.com/codestates/Moi_Client/wiki/API-Document)
