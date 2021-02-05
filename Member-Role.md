@@ -9,7 +9,7 @@
 <summary>이재홍[Leader]</summary>
 
 - **Position  ⚙️** : FullStack
-- **Stack** : `Node.js/express`, `MongoDB`, `AWS(EC2, Load Balancer, Route53, EC)`, `MongoDB Atlas`
+- **Stack** : `Node.js/express`, `MongoDB`, `AWS(EC2, Load Balancer, Route53, S3)`, `MongoDB Atlas`
 
    - **Basic_design  ⚙️**
 </details>
