@@ -49,9 +49,10 @@
 </details>
 <details>
 <summary>전낙원[Team Member]</summary>
-**[Client]**
 
-**Stack** : `React`, `Typescript`, `React-Hooks`, `Redux`, `Redux-saga`, `module-css`
+- **Position** : Front
+
+- **Stack** : `React`, `Typescript`, `React-Hooks`, `Redux`, `Redux-saga`, `module-css`
 
 - 리액트 디자인 패턴 선정 및 코드 스타일 가이드 규정
 - '**Figma**'를 이용한 화면 설계
